@@ -1,0 +1,369 @@
+WEBVTT
+
+1 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:00:02.710 --> 00:00:23.509
+Yeah. So, so this is around that context, right? Like, you remember before you left, we had this discussion around the fees, how the fee will be sent to and like we wanted to go through the proposal of the fees, right? And I had some comments on the fees proposal what was done. The one is like in the.
+
+2 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:00:23.509 --> 00:01:04.051
+We don't want we are not going to do that amount percent change right now because doesn't have it so we don't want to go that route, but essentially the fee being CB feeds directed by the fee type, right? We probably like as far as the consumer is calculating the percent, do we really need to break down or have logic in SAP to break down two fee types for the same fee? Then the definition of the fee itself says always on bundled calculate the fee. So that's the conversation discussion that we wanted to have where like that proposal do we want to like finalize between just go with one fee type or not.
+
+3 "Harsh Dubal" (1080951552)
+00:01:04.051 --> 00:01:11.550
+So when you say that P versus Q, right? I think that's the situation where we are talking when CB fees a percentage, right?
+
+4 "Harsh Dubal" (1080951552)
+00:01:11.550 --> 00:01:29.400
+So if the mandate is for CB fee to be a percentage, what we were thinking the week before last was that we will send two indicators, one is when we are going to include the the sub you know other than let's say e.g. a kid product like apple watch, we are going to.
+
+5 "Harsh Dubal" (1080951552)
+00:01:29.400 --> 00:01:49.400
+Other than the also need to include the the band also to the calculation of the CBE bandwidth band band value to the CBE calculation in that case we would have a different indicator e.g. Q versus when it is sold as a BTR product, we would send it as P So what I understand you.
+
+6 "Harsh Dubal" (1080951552)
+00:01:49.400 --> 00:02:13.694
+What you're saying Shiva is that we send it P NO matter what, whether it's a BTR product or whether it's a KTO product and if a band needs to be added to the net price that so in that situation it will be the owners would be at the POS or the OS and based on the product type to determine if, the band has to be added additionally to this or it is already included, right?
+
+7 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:02:13.694 --> 00:02:14.928
+Correct yeah.
+
+8 "Harsh Dubal" (1080951552)
+00:02:14.928 --> 00:02:24.982
+Okay. Yeah, I mean for us it is ok. For us it is fine. But I think it is up to the POS team and the OS team also to be ok with that, right?
+
+9 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:02:24.982 --> 00:02:26.933
+Yeah, so that's what the.
+
+10 "Dhruv (AOS) Patel" (3600766208)
+00:02:26.933 --> 00:02:42.480
+As I understand correctly, so you are saying that when there is a BTR, BTR would have only M part, right? So basically it would be P, but when there is a KTO like.
+
+11 "Dhruv (AOS) Patel" (3600766208)
+00:02:42.480 --> 00:03:06.327
+Part, right? So if there is a Gizmo part then you identify as a queue as of now. So whenever somebody configured the KTO watch with the BTR part with any type of band, we need to consider like when we see the queue then we need to consider the band part for the same percentage fee, right?
+
+12 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:03:06.327 --> 00:03:09.743
+Okay. That is the initial proposal.
+
+13 "Dhruv (AOS) Patel" (3600766208)
+00:03:09.743 --> 00:03:19.611
+Okay, now 2nd proposal is like we have it will be marked as a P NO matter what. Yeah. Right? Because the whole.
+
+14 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:03:19.611 --> 00:03:21.586
+Point is the fee is still one fee.
+
+15 "Dhruv (AOS) Patel" (3600766208)
+00:03:21.586 --> 00:03:23.091
+Okay, yeah.
+
+16 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:03:23.091 --> 00:03:32.242
+And the PRQ is not solving anything. The fee itself hard codedly means you have to do on the bundle part, so do we don't even have to differentiate this might take. Okay.
+
+17 "Dhruv (AOS) Patel" (3600766208)
+00:03:32.242 --> 00:03:43.093
+Okay, so anyway like whenever there is a P or anything, whenever there is a gizmo, we still need to add the same percentage for the bank by default, right?
+
+18 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:03:43.093 --> 00:03:44.986
+Like that's what the assumption.
+
+19 "Dhruv (AOS) Patel" (3600766208)
+00:03:44.986 --> 00:03:50.329
+Yeah, I think for us should be fine from your perspective.
+
+20 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:03:50.329 --> 00:04:13.110
+Yeah, and and the other thing through also is like the rounding logic also has been finalized by by tax team, right? So let me bring that also so so like consider from because I want to give the whole picture before you take a decision on what we want to do. So let me quickly get that.
+
+21 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:04:13.110 --> 00:04:34.310
+Yeah, ok. So, so today, right?
+
+22 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:04:34.310 --> 00:05:05.147
+So when it's BTR, so this is what we're discussing, so both can be P and assume the fee percent is 5.3 %, ok? And packs percent is whatever like I just put random numbers so I can sure denote the rounding issue which I wanted to because you can add rounding issues with rounded differently. So essentially the idea is like 300 into 5.3 % is the BTR case and this will be like 21.094 and so which means the total fee will be collected on a BTR is 21.0.
+
+23 "Dhruv (AOS) Patel" (3600766208)
+00:05:05.147 --> 00:05:08.432
+Right, so all the numbers are hypothetical here, not true.
+
+24 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:05:08.432 --> 00:05:25.849
+So whatever it is like we'll assume this is the number for now for this scenario. And for KKTO, what happens is let's let's say that watch is still 3908, but it but it's broken two 9399 making it 3908. So now if we individually do 5.5.
+
+25 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:05:25.849 --> 00:05:57.468
+Four and add the problem what happens is you could end up grounding both so essentially like 2.2 99 to 5.3 % because it becomes 15.847, which makes it 15.85 and the 99 into 5.3 % makes it 5.247 making it 5.25, so total will be 21.10. This is not what the tax team wanted, but rather what they wanted is always add the total and on the total compute the 5.3 % making it 21.09.
+
+26 "Dhruv (AOS) Patel" (3600766208)
+00:05:57.468 --> 00:06:00.186
+Yeah, that makes sense.
+
+27 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:06:00.186 --> 00:06:30.271
+Yeah, so this is the computation logic and essentially like as far as far as we are doing this logic this way for differently, we don't need any other indicator in the feed to separate because anyway it's hard coded for this feed type only to do this logic. That's what SAP is anyway driving from the feed. So are we ok with that with this logic in place? And having only one feet type, does it solve our use case completely for both? If so then we can just ask for one feeder, we don't need two feed types.
+
+28 "Dhruv (AOS) Patel" (3600766208)
+00:06:30.271 --> 00:06:30.870
+Time to make.
+
+29 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:06:30.870 --> 00:06:37.011
+Because only it increases the complexity of maintaining two features mapping to the same fee ultimately doesn't make sense.
+
+30 "Dhruv (AOS) Patel" (3600766208)
+00:06:37.011 --> 00:06:45.169
+All right. Yeah, that should be fine I think we can consider that, that way.
+
+31 "Harsh Dubal" (1080951552)
+00:06:45.169 --> 00:06:54.929
+So so Shiva one question, so we are still this I mean the the finalization that was that we did was that we would still be rounding.
+
+32 "Harsh Dubal" (1080951552)
+00:06:54.929 --> 00:07:10.863
+I mean we would still be doing the calculation for the scenario where we have a KTO product, we would do the summation of the individual net unit prices for the product and then do the calculation on top of it, right?
+
+33 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:07:10.863 --> 00:07:21.704
+Correct, so essentially we'll do like in this case of KTO 2909 plus 19 3908 on 3988 we'll do the 5.3 % and then round two digits.
+
+34 "Harsh Dubal" (1080951552)
+00:07:21.704 --> 00:07:31.469
+Got it, ok. Yeah, that is what I imagine is that would be the right thing ok and and the one more thing Ashish since you're not.
+
+35 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:07:31.469 --> 00:08:03.292
+The other handshake with PD three and PD two was like goes in call two also we need this data. So essentially what we were saying is since only is the actual thing where we are tracking in the feeds, our band has never tracked in the field because we're not supposed to track the band. So the entire fee amount we are planning to put against the Gismo in all the feeds that we set out after computation. We are not going to be not going to split the fees because splitting the fees causes this variance. So the whole idea is the whole 21.09 will be put against this phone set.
+
+36 "Harsh Dubal" (1080951552)
+00:08:03.292 --> 00:08:07.710
+Okay, so, yeah, I mean in the fields, right? I think.
+
+37 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:08:07.710 --> 00:08:19.764
+That is after the transactional feed. Transactional data which you're pumping out. That is how we send the data out. Oh, because in your field in your field, now we are going to send like this right.
+
+38 "Harsh Dubal" (1080951552)
+00:08:19.764 --> 00:08:23.284
+Yeah, that is correct. We will be sending it only to the.
+
+39 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:08:23.284 --> 00:08:36.886
+Essentially which means even though we computer at the band level also in this case, we will not break down the fees, but rather the total summed up fees will be sent against back in case more. Yeah yeah.
+
+40 "Harsh Dubal" (1080951552)
+00:08:36.886 --> 00:08:38.291
+Yes yes right.
+
+41 "Dhruv (AOS) Patel" (3600766208)
+00:08:38.291 --> 00:08:58.752
+Right but but isn't it is passed as a Z part like Z zero YQ, right? For the KTO? Like that is the fee associated with that part, right? Basically Z zero YQ is a combination of the band, right? So has NO price original dummy. So that's what we were asking they were saying.
+
+42 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:08:58.752 --> 00:09:12.959
+Like because the guess I mean if you see from this, right? Originally the fee defines is only the guest mode to be the tax applicable, like the fee applicable. So that's why we kind of handshake to pass that ontare amount against the guest mode itself to make.
+
+43 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:09:12.959 --> 00:09:33.789
+Consistency between what came inside the feed and what we are pumping out but we could do either z part or yeah yeah but with the handshake what also wanted for call to everything was to pass it against the. So we also made it consistent that in all the retail will push it against the gismo.
+
+44 "Dhruv (AOS) Patel" (3600766208)
+00:09:33.789 --> 00:09:35.471
+Okay.
+
+45 "Harsh Dubal" (1080951552)
+00:09:35.471 --> 00:09:44.188
+Yeah, yeah, right. I think we have a similar understanding on and you're saying that this was also confirmed to our my our team also.
+
+46 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:09:44.188 --> 00:09:45.712
+Last week, right? Yeah chandra.
+
+47 "Harsh Dubal" (1080951552)
+00:09:45.712 --> 00:09:50.648
+Yeah, I think my understanding is the same, yeah, I think it would be the same.
+
+48 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:09:50.648 --> 00:10:08.299
+Okay but this is this was the last call there was a gap around this design where we wanted to confirm with the was also before we could take the call with the two fee types or one feet type if confirmed and confirmed, we want to keep it one feet type only like we can solve the future use case where we can generalize for any.
+
+49 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:10:08.299 --> 00:10:17.552
+Fees later, like Bruno said, but at this point we can just go with one fee type then, if all are in agreement.
+
+50 "Harsh Dubal" (1080951552)
+00:10:17.552 --> 00:10:22.124
+Yeah, I think that should be the right way, yeah.
+
+51 "Dhruv (AOS) Patel" (3600766208)
+00:10:22.124 --> 00:10:59.470
+Right yeah so another question about like since this is when it comes to the net price, right, after discounted and there is a possibility that from AOS side it could be some issue about rounding, let's say, right? Then, I believe Bruno was agreeing to agreeing that like should not block the order, right? In that case if the fee has.
+
+52 "Harsh Dubal" (1080951552)
+00:10:59.470 --> 00:11:06.029
+Yeah yeah yeah correct so what we have decided is that we are going to.
+
+53 "Harsh Dubal" (1080951552)
+00:11:06.029 --> 00:11:26.029
+Simply accept the calculation that AOS has done. So basically what we are going to do is from SAP, we are not going to do any sort of comparison with THEOS and in fact, whatever value AOS is going to send us as a CBEC value, that is the final value and that is what we are going to even use at SAP and we are not going to do that.
+
+54 "Harsh Dubal" (1080951552)
+00:11:26.029 --> 00:11:48.679
+Like I mean we would do the calculation at SAP end, but that would be primarily used only for B to B orders and in situations where we don't receive the value from AOS. Otherwise, whatever AOS has calculated, that would be the final value. So I think what we need to work with work is like work with Angeli from Angeli.
+
+55 "Harsh Dubal" (1080951552)
+00:11:48.679 --> 00:12:08.679
+See from the team to from team to, you know, make the IDOC changes. Currently we are getting the ZENV ZWN, sorry, which is the web calculated recycle fee. We of that we need to pass this, the new field and the new condition type gcfff, which would be the final CB.
+
+56 "Harsh Dubal" (1080951552)
+00:12:08.679 --> 00:12:35.409
+For, for the, for those items where the CBE fee is applicable and in cases where it is like a Gismo and band scenario we expect the CBE fee to only come at the Gismo level as well. So things like that, I think those things also need to be discussed. I think of course those those things need to happen where when Angeli is also there and those are the order inductions, but I think Angeli relies on drove your team.
+
+57 "Dhruv (AOS) Patel" (3600766208)
+00:12:35.409 --> 00:12:59.459
+Into the values right so yeah she's expecting value from us, but whatever the conversion needs to be done, like she's going to be doing, yeah. Okay. Yeah. And one more thing like so in terms of going live, right? So I assume that somewhere in December maybe SAP is going to push the feed.
+
+58 "Dhruv (AOS) Patel" (3600766208)
+00:12:59.459 --> 00:13:19.459
+Right, so but the specific date to go live is 1st January, right? So we are, is it ok to have a PVT kind of environment, right? So even though let's say, the feed is coming from the SAP somewhere in November or December whenever, right? So even in production it can be tested.
+
+59 "Dhruv (AOS) Patel" (3600766208)
+00:13:19.459 --> 00:13:30.109
+Under PVT, right? And even though we push the order to the SAP, should it be fine, right? Under PVT or does.
+
+60 "Harsh Dubal" (1080951552)
+00:13:30.109 --> 00:14:02.959
+Until we decide to go live because what will happen right for us to send you in the feed, we need to have the the CV fee maintained in SAP also. So from at our end we would not even maintain the condition records if, you know, the CBE fee, I mean if, if you're not going live, let's say because in SAP we are targeting to deploy the changes in November itself. So between November, when we deploy the changes in January when we go live until we go live, we would not be maintaining those conditions in SAP at all. So we would not maintain the CBE fee.
+
+61 "Harsh Dubal" (1080951552)
+00:14:02.959 --> 00:14:14.546
+There's a flat value or as a percentage at all. We would maintain only when we decide to go live. So any fields that happen in between that time would not have the the CB fees being sent.
+
+62 "Dhruv (AOS) Patel" (3600766208)
+00:14:14.546 --> 00:14:24.191
+Okay, but but the fees will be there under feed, right? You are going to send the feed, even in the production before 1 January, right?
+
+63 "Harsh Dubal" (1080951552)
+00:14:24.191 --> 00:14:26.807
+Yeah, correct. But then in that case.
+
+64 "Dhruv (AOS) Patel" (3600766208)
+00:14:26.807 --> 00:14:43.319
+But, but in that case, let's say we are under PVT production, right? Because we need to test it in production whether it is working or not. So from service point of view, we will have a PVT configuration where under PVT you can place an order.
+
+65 "Dhruv (AOS) Patel" (3600766208)
+00:14:43.319 --> 00:15:07.946
+And we can see that let's say, delivery fee as like CBE fee, right? And we can push the order into SAP, right? And SAP will basically process that order. But since you don't have that condition type there, it shouldn't matter or like they can review the order also right at the same time?
+
+66 "Harsh Dubal" (1080951552)
+00:15:07.946 --> 00:15:25.904
+Yeah, so, yeah, so then that's the problem so if you guys are doing PVT at that time, what that would mean is that SAP is also setting this up because if, because if the problem is if we do the setup, we can do it effective in the future, but yeah, I will have to.
+
+67 "Dhruv (AOS) Patel" (3600766208)
+00:15:25.904 --> 00:15:42.209
+Because we need to think about the testing scenario, right? When we go live with the release, like whatever the release like.two, right? 20 six.two, under PVD let's say it is live and SAP is also there.
+
+68 "Dhruv (AOS) Patel" (3600766208)
+00:15:42.209 --> 00:15:58.969
+Feed is there but effective date going live is 1 January. So 1 January we push the config and basically go live and remove the PVT and everything will be working but in between that time we need to test whether everything is working under PVT.
+
+69 "Harsh Dubal" (1080951552)
+00:15:58.969 --> 00:16:06.394
+Yeah, we'll have to discuss further on that though we have to because what you're trying to say is in between if you want to validate it.
+
+70 "Dhruv (AOS) Patel" (3600766208)
+00:16:06.394 --> 00:16:09.119
+You want to see yes but tell me one thing we.
+
+71 "Harsh Dubal" (1080951552)
+00:16:09.119 --> 00:16:16.524
+But that PVD so those you mean those will not be real production examples, right? It would be would just be live examples live.
+
+72 "Dhruv (AOS) Patel" (3600766208)
+00:16:16.524 --> 00:16:29.749
+Customer order. It would be live order like we can place under PVT production it it would be production order, right? But since it is under PVT, it would be not like a customer placing order, but it is placed by our QA or QA or someone right.
+
+73 "Harsh Dubal" (1080951552)
+00:16:29.749 --> 00:16:31.722
+Okay ok.
+
+74 "Dhruv (AOS) Patel" (3600766208)
+00:16:31.722 --> 00:16:37.847
+Okay it is live production but like not from customer basically.
+
+75 "Harsh Dubal" (1080951552)
+00:16:37.847 --> 00:16:51.568
+Okay ok ok and but that environment that you have the PVT environment in the OS and is that tied up with a UT two or a IT two system at SAP or is the production system.
+
+76 "Dhruv (AOS) Patel" (3600766208)
+00:16:51.568 --> 00:17:19.543
+It's a production system basically. So on our side we have like a PVD configuration. So under PVD storefront, if somebody goes and look at it, they can see the CBE fee in a cart review and everywhere as if like a production order, but customer cannot see it. Customer cannot place it. Only internally who knows the PVT URL they can place the order with.
+
+77 "Dhruv (AOS) Patel" (3600766208)
+00:17:20.146 --> 00:17:23.035
+Got it, but it is everything is same like production data.
+
+78 "Harsh Dubal" (1080951552)
+00:17:23.035 --> 00:17:27.347
+Got it, ok. I think we need to discuss.
+
+79 "Dhruv (AOS) Patel" (3600766208)
+00:17:27.347 --> 00:17:44.246
+Yeah, so many projects on the US side it is always like under PVT for because dates are specific, right? To go live and all those things. So we need to basically we can have a meeting with Bruno and everyone to just discuss about this scenario.
+
+80 "Harsh Dubal" (1080951552)
+00:17:44.246 --> 00:18:13.979
+Sure sure sure yeah so I think I think just to sum up right today I think what we are concluding is that we would send just one common identifier and the POS and AOs would at their end be able to determine if it is going to be a BTR situation where they include just a product price and calculate the value of of that or it's a KTO situation in that case they would also include the band. So that is one thing. 2nd thing is.
+
+81 "Harsh Dubal" (1080951552)
+00:18:13.979 --> 00:18:29.789
+When we actually do the calculation for the rounding perspective, we do the summation of the band and the and the and do the, the rounding I mean the calculation of CBP on that summed up value.
+
+82 "Harsh Dubal" (1080951552)
+00:18:29.789 --> 00:18:49.789
+And then the rounding would happen only once. The 3rd thing is, as far as the transactional data is concerned, we would only capture the CB fee at the level only especially in cases where it's a KTO situation, but.
+
+83 "Harsh Dubal" (1080951552)
+00:18:49.789 --> 00:18:53.431
+ATR situation it doesn't matter.
+
+84 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:18:53.431 --> 00:19:00.527
+Right yep yeah I'm good with it yeah and there was also good with it. Okay.
+
+85 "Harsh Dubal" (1080951552)
+00:19:00.527 --> 00:19:28.528
+Got it. Perfect. Okay, and the last thing I mean of course what we discussed is that that'll be another discussion that we need with Angeli to finalize on how do we, the new condition that they will be sending it to us and how it would work for the specific situations that we can discuss that would be the order induction part and then of course the PVT part, so these are the two open things which we can conclude in subsequently.
+
+86 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:19:28.528 --> 00:19:36.792
+Yeah, so Sandeep so you're good with it, right? Like what are you discussed, like I think you are not directly impacted, but.
+
+87 "Sundeep Bharthepudi" (188163328)
+00:19:36.792 --> 00:19:39.425
+Yes yes, I'm ok with the help.
+
+88 "Sivaraman Viswanathan(He,Him,His)" (3733578496)
+00:19:39.425 --> 00:19:41.007
+Yeah. Okay.
+
+89 "Harsh Dubal" (1080951552)
+00:19:41.007 --> 00:19:46.232
+Okay. All right, thank you.
+
+90 "Madhavi Mishra" (3111506944)
+00:19:46.232 --> 00:19:48.368
+Thanks everyone. I can.
+
+91 "Harsh Dubal" (1080951552)
+00:19:49.483 --> 00:19:51.607
+Thank you. Bye.
+
+92 "Dhruv (AOS) Patel" (3600766208)
+00:19:51.607 --> 00:19:59.509
+Okay.
